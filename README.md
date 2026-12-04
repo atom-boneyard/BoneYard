@@ -24,3 +24,7 @@ Modular Linux diagnostic and network audit CLI written in Python. Combines syste
 ## Kiro CLI Workflow
 
 Includes `.kiro/steering/` and `.kiro/specs/` to define project conventions and diagnostic requirements. Core modules were built and tested on Linux, while Kiro CLI and `.kiro/` artifacts standardized conventions, requirements specs, and final documentation review.
+
+### Recent Kiro CLI Audit & Validation Update
+- Generated `.kiro/steering/real-validation.md` via `kiro-cli` to document exact `/proc` and `/proc/net/*` parsing rules, PID-to-inode mapping, and non-fabricated telemetry guarantees.
+- Updated `.kiro/specs/boneyard-diagnostics/requirements.md` after running `unittest` to cover `trend_tracker` and explicit threshold simulation (`--sim-avail-pct`).
